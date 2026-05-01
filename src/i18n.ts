@@ -1,0 +1,225 @@
+import i18n from 'i18next';
+import { initReactI18next } from 'react-i18next';
+import LanguageDetector from 'i18next-browser-languagedetector';
+
+const resources = {
+  en: {
+    translation: {
+      nav: {
+        links: 'Site Index',
+        home: 'Home',
+        about: 'About',
+        temples: 'Temples',
+        calendar: 'Calendar',
+        contact: 'Contact',
+        title: '發一天元圓通美國道務中心',
+        subtitle: 'Temple of United Piety',
+      },
+      home: {
+        title: 'Temple of United Piety',
+        titleZh: '發一天元圓通美國道務中心',
+        subtitle: 'A Network of Affiliated Tao Temples Across the United States',
+        introHeading: 'Welcome to the Temple of United Piety',
+        introBody: 'The U.S. center of Fa-Yi Tian-Yuan Yuan-Tong (發一天元圓通) — connecting affiliated Tao temples across the country in service of the Heavenly Way and the unity of the five great religions.',
+        ctaTemples: 'Find a Temple',
+        ctaLearn: 'Learn About Us',
+        divineText: 'Ming Ming Shang Di Wu Liang Qing Xu Zhi Zun Zhi Sheng San Jie Shi Fang Wan Ling Zhen Zai',
+        wisdomText: 'Tao is Transmitted by Saints, Cultivation Depends on Oneself; Virtue Comes from Actions, Destiny from Heaven',
+        fiveReligionsText: 'Unity of Five Religions: Confucianism, Buddhism, Taoism, Christianity, Islam',
+      },
+      about: {
+        title: 'About Us',
+        intro: 'Temple of United Piety (發一天元圓通美國道務中心) is the U.S. coordinating center for affiliated Tao temples under the Fa-Yi Tian-Yuan Yuan-Tong lineage. Through our network of temples across the United States, we share the wisdom of the Heavenly Way (天道) and promote the unity of the five great religions in everyday life.',
+        missionTitle: 'Our Mission',
+        missionBody: 'We are dedicated to spreading the teachings of the Heavenly Way, fostering moral cultivation, and supporting affiliated temples in serving their local communities. Through study, ceremony, and quiet practice, we work toward the ideal of "Great Unity" (大同) envisioned by Confucius — a peaceful and harmonious world.',
+        purposeTitle: 'The Purpose of Tao',
+        fiveReligionsTitle: 'Five Great Religions',
+        callToAction: 'To learn more, please visit one of our affiliated temples.',
+        purposeItems: [
+          'To venerate the Heavens and the Earth.',
+          'To worship God and revere all Saints of Heavens.',
+          'To be patriotic, loyal, and responsible.',
+          'To be of virtuous character and uphold the Rules of Propriety.',
+          'To carry out the filial duties to one\'s parents.',
+          'To honor and respect one\'s teachers and elders.',
+          'To be faithful to friends.',
+          'To live harmoniously with neighbors.',
+          'To rid oneself of misdeed, and to pursue kindness.',
+          'To expound upon the Five Bonds of Human Relationships and the Eight Cardinal Virtues.',
+          'To preach the main principles of the five major religions.',
+          'To obey and respectfully practice the Four Ethical Principles, the Three Cardinals, and the Five Constant Virtues.',
+          'To cleanse the mind, purify the soul and eliminate unclean thoughts.',
+          'To cultivate one\'s true-self by utilizing one\'s temporary-self.',
+          'To restore one\'s original Buddha-nature.',
+          'To continually inspire one\'s conscience and intuitive abilities until perfection is achieved.',
+          'To establish and reach one\'s own goals, then to help others do so.',
+          'To transform the world into a peaceful, and orderly society.',
+          'To enlighten the minds of people and enable them to return to a state of benevolence.',
+          'To aspire and bring harmony to the world by pursuing this PATH.'
+        ]
+      },
+      temples: {
+        title: 'Affiliated Temples',
+        subtitle: 'Our network of temples across the United States',
+        intro: 'Each affiliated temple operates locally while sharing the same teachings and practices. To learn about a specific temple — including services, lecture schedules, and how to visit — please reach out using the contact information below or visit the temple\'s own website where available.',
+        visitWebsite: 'Visit Website',
+        contactForInfo: 'Contact us for details',
+        regionLabel: 'Region',
+        viewPhotos: 'View Photos',
+        photoCount_one: '{{count}} photo',
+        photoCount_other: '{{count}} photos',
+      },
+      gallery: {
+        close: 'Close',
+        prev: 'Previous photo',
+        next: 'Next photo',
+        goto: 'Go to photo',
+      },
+      calendar: {
+        title: 'Calendar',
+        subtitle: 'Upcoming events and ceremonies',
+        intro: 'Browse our shared calendar of ceremonies, study sessions, and special events held across our affiliated temples.',
+        viewFull: 'Open in Google Calendar',
+      },
+      contact: {
+        title: 'Contact Us',
+        intro: 'For general inquiries about Temple of United Piety or to be connected with one of our affiliated temples, please reach out by email.',
+        email: 'Email',
+        findUs: 'Get in Touch',
+        location: 'Location',
+        openInGoogleMaps: 'Open in Google Maps',
+        mapTitle: 'Temple of United Piety — location map',
+        welcomeMessage: 'We welcome questions from anyone interested in learning about the Heavenly Way or visiting one of our affiliated temples.',
+        viewTemples: 'View our temples',
+      },
+      footer: {
+        copyright: '© 2025 Temple of United Piety. All rights reserved.',
+        privacyPolicy: 'Privacy Policy',
+        legalInfo: 'Legal Information',
+      },
+      cookies: {
+        message: 'We use cookies to enhance your experience and for analytics. By continuing to use this site, you consent to our use of cookies.',
+        accept: 'Accept',
+        decline: 'Decline',
+        learnMore: 'Learn More',
+      },
+    },
+  },
+  zh: {
+    translation: {
+      nav: {
+        links: '網站索引',
+        home: '首頁',
+        about: '關於我們',
+        temples: '各地佛堂',
+        calendar: '行事曆',
+        contact: '聯絡我們',
+        title: '發一天元圓通美國道務中心',
+        subtitle: 'Temple of United Piety',
+      },
+      home: {
+        title: '發一天元圓通美國道務中心',
+        titleZh: '發一天元圓通美國道務中心',
+        subtitle: '美國各地佛堂聯網',
+        introHeading: '歡迎光臨發一天元圓通美國道務中心',
+        introBody: '本中心為發一天元圓通美國道務之總聯絡處，連結全美各地之分支佛堂，共同弘揚天道、宣揚五教合一之精神。',
+        ctaTemples: '尋找佛堂',
+        ctaLearn: '認識我們',
+        divineText: '明明上帝 無量清虛 至尊至聖 三界十方 萬靈真宰',
+        wisdomText: '道在聖傳修在己 德由人蹟命由天',
+        fiveReligionsText: '五教合一：儒 釋 道 耶 回',
+      },
+      about: {
+        title: '關於我們',
+        intro: '發一天元圓通美國道務中心為發一天元圓通在美國之道務聯絡中心，統籌全美各地分支佛堂之事務。透過遍布全美之佛堂網絡，本中心致力於弘揚天道智慧，並倡導五教合一之精神，落實於日常生活。',
+        missionTitle: '我們的使命',
+        missionBody: '本中心致力於弘揚天道、敦促修身養性，並協助各地分支佛堂服務在地社群。透過研讀、禮儀與修持，朝向孔子所揭櫫之「大同世界」邁進，願世界祥和、人心向善。',
+        purposeTitle: '道之宗旨',
+        fiveReligionsTitle: '五大宗教',
+        callToAction: '欲深入了解，歡迎至各地分支佛堂參訪。',
+        purposeItems: [
+          '敬天地，禮神明',
+          '愛國忠事',
+          '敦品崇禮',
+          '孝父母',
+          '重師尊',
+          '信朋友',
+          '和鄉鄰',
+          '改惡向善',
+          '講明五倫八德',
+          '闡發五教聖人之奧旨',
+          '恪遵四維綱常之古禮',
+          '洗心滌慮',
+          '借假修真',
+          '恢復本性之自然',
+          '啟發良知良能之至善',
+          '己立立人，己達達人',
+          '挽世界為清平',
+          '化人心為良善',
+          '冀世界為大同'
+        ]
+      },
+      temples: {
+        title: '各地佛堂',
+        subtitle: '遍布全美之分支佛堂',
+        intro: '各分支佛堂於在地獨立運作，同秉相同之教義與修持。如欲了解某佛堂之共修、課程或參訪事宜，敬請以下方聯絡資訊洽詢；部分佛堂另設有專屬網站，亦歡迎逕行瀏覽。',
+        visitWebsite: '瀏覽網站',
+        contactForInfo: '請洽詢本中心',
+        regionLabel: '地區',
+        viewPhotos: '瀏覽照片',
+        photoCount_other: '共 {{count}} 張照片',
+      },
+      gallery: {
+        close: '關閉',
+        prev: '上一張',
+        next: '下一張',
+        goto: '前往第',
+      },
+      calendar: {
+        title: '行事曆',
+        subtitle: '近期活動與法會',
+        intro: '瀏覽各地分支佛堂之共修、法會及特別活動行事曆。',
+        viewFull: '在 Google 日曆中開啟',
+      },
+      contact: {
+        title: '聯絡我們',
+        intro: '若有任何關於發一天元圓通美國道務中心之諮詢，或欲與分支佛堂聯繫，敬請來信。',
+        email: '電子郵件',
+        findUs: '與我們聯繫',
+        location: '地址',
+        openInGoogleMaps: '在 Google 地圖中開啟',
+        mapTitle: '美國道務中心 — 位置地圖',
+        welcomeMessage: '我們歡迎所有對天道教義感興趣，或欲參訪分支佛堂之朋友來信詢問。',
+        viewTemples: '瀏覽各地佛堂',
+      },
+      footer: {
+        copyright: '© 2025 發一天元圓通美國道務中心。保留所有權利。',
+        privacyPolicy: '隱私政策',
+        legalInfo: '法律資訊',
+      },
+      cookies: {
+        message: '我們使用 Cookie 來提升您的體驗並進行分析。繼續使用本網站即表示您同意我們使用 Cookie。',
+        accept: '接受',
+        decline: '拒絕',
+        learnMore: '了解更多',
+      },
+    },
+  },
+};
+
+i18n
+  .use(LanguageDetector)
+  .use(initReactI18next)
+  .init({
+    resources,
+    fallbackLng: 'en',
+    detection: {
+      order: ['localStorage', 'navigator', 'htmlTag'],
+      caches: ['localStorage'],
+    },
+    interpolation: {
+      escapeValue: false,
+    },
+  });
+
+export default i18n;
