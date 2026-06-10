@@ -16,6 +16,7 @@ const buildEmbedSrc = (lang: string) => {
 };
 
 const openInGoogleHref = `https://calendar.google.com/calendar/u/0/r?cid=${encodeURIComponent(config.googleCalendarId)}`;
+const registerClassesHref = 'https://meetings.upt1.org/';
 
 const Calendar = () => {
   const { t, i18n } = useTranslation();
@@ -68,7 +69,7 @@ const Calendar = () => {
               </div>
             </div>
 
-            <div className="mt-6 text-center">
+            <div className="mt-6 flex flex-wrap items-center justify-center gap-3">
               <a
                 href={openInGoogleHref}
                 target="_blank"
@@ -93,6 +94,32 @@ const Calendar = () => {
                   <line x1="3" y1="10" x2="21" y2="10" />
                 </svg>
                 {t('calendar.viewFull')}
+              </a>
+
+              <a
+                href={registerClassesHref}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 px-6 py-3 bg-primary-700 hover:bg-primary-600 text-white rounded-full font-medium transition-colors duration-300 shadow-lg shadow-primary-900/20"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="18"
+                  height="18"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                  <circle cx="8.5" cy="7" r="4" />
+                  <line x1="20" y1="8" x2="20" y2="14" />
+                  <line x1="23" y1="11" x2="17" y2="11" />
+                </svg>
+                {isZh ? '報名課程' : 'Register Classes'}
               </a>
             </div>
           </motion.div>
