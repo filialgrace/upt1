@@ -83,7 +83,7 @@ export const temples: Temple[] = [
     },
     {
         id: 'ciai',
-        nameZh: '北加慈藹佛堂',
+        nameZh: '北加慈靄佛堂',
         nameEn: 'Northern California Way of Heaven',
         region: { en: 'Northern California', zh: '北加州' },
     },
